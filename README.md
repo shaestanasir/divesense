@@ -4,7 +4,7 @@
 
 DiveSense is a phone app for snorkelers and amateur scuba divers. The phone goes inside a waterproof case with **three physical buttons: UP, OK and DOWN**. Underwater, the touchscreen is switched off and the buttons control everything. Back on the surface, touch turns on again.
 
-👉 **[Open the clickable Figma prototype]([https://www.figma.com/proto/H05LyTlQGvQQlpFufOUPr8/DiveSense_Prototype_001421798?node-id=0-1&t=AczWvFYhFRbvQ1tp-1]
+👉 **[Open the clickable Figma prototype](https://www.figma.com/proto/H05LyTlQGvQQlpFufOUPr8/DiveSense_Prototype_001421798?node-id=0-1&t=AczWvFYhFRbvQ1tp-1)
 
 ## The problem
 
